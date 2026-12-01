@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Reminder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Task Reminder</h1>
+        <p class="subtitle">Keep track of what you need to do.</p>
+
+        <form id="task-form">
+            <label for="task-name">Task</label>
+            <input
+                type="text"
+                id="task-name"
+                placeholder="e.g. Submit assignment"
+                required
+            >
+
+            <label for="task-time">Date and time</label>
+            <input type="datetime-local" id="task-time" required>
+
+            <button type="submit">Add Reminder</button>
+
+            <button id="enable-notifications" type="button">Enable Push Notifications 🔔</button>
+
+        </form>
+
+        <section class="tasks-section">
+            <h2>My Reminders</h2>
+            <ul id="task-list">
+                <li class="empty-message">No reminders yet.</li>
+            </ul>
+        </section>
+    </main>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

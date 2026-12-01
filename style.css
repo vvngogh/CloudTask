@@ -1,0 +1,205 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 30px 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #713b50;
+
+    /* Dreamy pink sky */
+    background:
+        radial-gradient(ellipse at 15% 20%,
+            rgba(255, 255, 255, 0.95) 0%,
+            rgba(255, 255, 255, 0.0) 35%),
+        radial-gradient(ellipse at 85% 15%,
+            rgba(255, 255, 255, 0.75) 0%,
+            transparent 30%),
+        radial-gradient(ellipse at 80% 80%,
+            rgba(255, 224, 237, 0.9) 0%,
+            transparent 35%),
+        linear-gradient(135deg, #ffe6f0, #f7bfd5 50%, #fce5ee);
+}
+
+/* Main rose-pink task card */
+.container {
+    width: min(90%, 550px);
+    margin: 50px auto;
+    padding: 32px;
+
+    background: rgba(232, 151, 183, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 24px;
+
+    box-shadow:
+        0 16px 40px rgba(153, 75, 108, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    color: #fff7fb;
+    font-size: 2rem;
+    letter-spacing: -0.5px;
+    text-shadow: 0 2px 8px rgba(133, 56, 91, 0.15);
+}
+
+.subtitle {
+    margin-top: 0;
+    margin-bottom: 28px;
+    color: #7d3f59;
+    line-height: 1.6;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    margin-top: 8px;
+    color: #713b50;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 12px;
+
+    background: rgba(255, 247, 251, 0.92);
+    color: #713b50;
+    font-family: inherit;
+    font-size: 15px;
+
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+    border-color: #a94f76;
+    box-shadow: 0 0 0 3px rgba(169, 79, 118, 0.15);
+}
+
+input::placeholder {
+    color: #bd8a9f;
+}
+
+button {
+    margin-top: 12px;
+    padding: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+
+    background: #a94770;
+    color: white;
+
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+    box-shadow: 0 5px 12px rgba(130, 48, 83, 0.18);
+    transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background: #91365e;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.tasks-section {
+    margin-top: 34px;
+}
+
+.tasks-section h2 {
+    color: #fff7fb;
+    font-size: 1.3rem;
+    text-shadow: 0 1px 5px rgba(133, 56, 91, 0.12);
+}
+
+#task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0;
+    list-style: none;
+}
+
+.task-item {
+    padding: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 14px;
+
+    background: rgba(255, 241, 247, 0.9);
+    box-shadow: 0 4px 12px rgba(132, 54, 88, 0.08);
+
+    overflow-wrap: anywhere;
+}
+
+.task-item strong {
+    display: block;
+    margin-bottom: 7px;
+    color: #793750;
+    font-size: 1rem;
+}
+
+.task-time {
+    color: #a2647d;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.empty-message {
+    padding: 14px 0;
+    color: #fff7fb;
+    opacity: 0.9;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px 0;
+    }
+
+    .container {
+        margin: 20px auto;
+        padding: 24px 20px;
+        border-radius: 20px;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+}
+
+
+.delete-button {
+    display: block;
+    width: auto;
+    margin-top: 12px;
+    padding: 8px 16px;
+
+    background: #f8d5e2;
+    color: #91365e;
+    border: 1px solid #e9a9c1;
+    border-radius: 9px;
+
+    font-size: 13px;
+    box-shadow: none;
+}
+
+.delete-button:hover {
+    background: #f0b9ce;
+    transform: translateY(-1px);
+}
