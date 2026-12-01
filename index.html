@@ -36,8 +36,32 @@
                 <li class="empty-message">No reminders yet.</li>
             </ul>
         </section>
+        <section class="tasks-section">
+
+    <h2>Add Attachment</h2>
+
+    <form id="attach-form">
+
+        <label for="attach-title">Title</label>
+        <input type="text" id="attach-title" required>
+
+        <label for="attach-note">Note</label>
+        <input type="text" id="attach-note" required>
+
+        <label for="attach-image">Image</label>
+        <input type="file" id="attach-image" accept="image/*">
+
+        <button type="submit">Add Attachment</button>
+
+    </form>
+
+    <h2>My Attachments</h2>
+    <ul id="attach-list"></ul>
+
+</section>
     </main>
 
     <script type="module" src="script.js"></script>
+    <script type="module" src="database.js"></script>
 </body>
 </html>
